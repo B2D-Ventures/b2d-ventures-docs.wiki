@@ -1,5 +1,5 @@
 ## Investment Platform Use Case Diagram
-![Investment Platform Use Case Diagram](<URL_to_your_use_case_diagram>)
+![Investment Platform Use Case Diagram](<SOON>)
 
 ## Brief Use Case
 - **Manage Users**: Admin can view, edit, and delete user accounts.
