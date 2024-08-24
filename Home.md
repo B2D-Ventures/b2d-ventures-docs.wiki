@@ -17,9 +17,6 @@ This Wiki is an archive of the B2D Ventures project documentation.
 ### Design and Architecture
 - [[Domain Model]]
 - [[Use Case Diagram]]
-- [[Brief Use Cases]]
-- [[Casual Use Cases]]
-- [[Fully Dressed Use Cases]]
 - [[UML Class Diagram]]
 - [[ER Diagram]]
 
