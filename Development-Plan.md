@@ -31,5 +31,3 @@ We'll have a daily meeting at 09:00 PM on Discord and the Sprint Retrospective w
 | PostgreSQL | Database management |
 | Git/GitHub | Version control and collaboration |
 | Vercel | Deployment |
-
-[The rest of the Development Plan wiki page content remains the same, including the Components, Tools, and Risks and Mitigation Strategies sections.]
