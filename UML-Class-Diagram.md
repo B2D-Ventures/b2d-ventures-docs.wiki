@@ -1,0 +1,1 @@
+![uml_diagram.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/images/uml_diagram.png)
