@@ -40,40 +40,9 @@ The investment landscape for startups can be complex and challenging to navigate
   - Platform Administrators
   - Legal Team
 
+
 ## Development Plan
-
-### Timeline (4 Months)
-
-#### Month 1: Common Features and Infrastructure
-- Requirements analysis and system design
-- Database schema design
-- User interface mockups
-- Develop User Registration and Authentication
-- Implement Meeting Scheduler
-- Set up basic profile management
-- Begin infrastructure setup and hosting configuration
-
-#### Month 2: Admin Features
-- Develop Administrative Dashboard
-- Implement change approval system
-- Set up Legal Agreement System management
-- Continue infrastructure setup and security implementations
-
-#### Month 3: Investor Features
-- Develop Startup Deal Browsing and Filtering
-- Create Simplified Startup Profile viewing
-- Implement Private Data Room access
-- Develop Simulated Investment Processing
-- Create Investor Portfolio Tracking
-- Begin integration testing
-
-#### Month 4: Startup Features and Finalization
-- Develop Create and Manage Simplified Startup Profiles
-- Implement Manage Private Data Rooms (static content)
-- Set up Receive Simulated Investments functionality
-- Conduct comprehensive testing and bug fixes
-- Finalize integrations between all modules
-- Prepare documentation and presentation materials
+Our Development Plan, Process, Components, and Tools are stored in [[Development Plan Wiki Page|Development Plan]]
 
 
 ## Tech Stack
