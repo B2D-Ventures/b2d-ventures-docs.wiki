@@ -23,23 +23,11 @@ This Wiki is an archive of the B2D Ventures project documentation.
 - [[UML Class Diagram]]
 - [[ER Diagram]]
 
-### Technical Documentation
-- [[Tech Stack]]
-- [[API Endpoints]]
-- [[Development Plan]]
-- [[Cost Estimation]]
-
 ### Structural Documents
 - [[Branch Convention]]
 - [[Class Diagram]]
 - [[Coding Guide]]
 - [[Domain Model]]
-
-### Team Process
-- [[Iteration Process]]
-- [[Communication Guidelines]]
-- [[Version Control Practices]]
-- [[Code Review Process]]
 
 ### Progression Documents
 - [Project Board](https://github.com/orgs/B2D-Ventures/projects/2)
