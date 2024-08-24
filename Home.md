@@ -20,11 +20,6 @@ This Wiki is an archive of the B2D Ventures project documentation.
 - [[UML Class Diagram]]
 - [[ER Diagram]]
 
-### Structural Documents
-- [[Branch Convention]]
-- [[Class Diagram]]
-- [[Coding Guide]]
-- [[Domain Model]]
 
 ### Progression Documents
 - [Project Board](https://github.com/orgs/B2D-Ventures/projects/2)
