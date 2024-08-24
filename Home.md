@@ -14,10 +14,6 @@ This Wiki is an archive of the B2D Ventures project documentation.
 - [[User Stories]]
 - [[Vision Statement]]
 
-### Requirements
-- [[Requirement Gathering]]
-- [[User Stories]]
-
 ### Design and Architecture
 - [[Domain Model]]
 - [[Use Case Diagram]]
