@@ -14,10 +14,6 @@ This Wiki is an archive of the B2D Ventures project documentation.
 - [[User Stories]]
 - [[Vision Statement]]
 
-### Project Overview
-- [[Project Features]]
-- [[Stakeholders]]
-
 ### Requirements
 - [[Requirement Gathering]]
 - [[User Stories]]
