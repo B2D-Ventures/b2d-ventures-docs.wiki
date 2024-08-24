@@ -1,0 +1,1 @@
+![er_diagram.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/images/er_diagram.png)
