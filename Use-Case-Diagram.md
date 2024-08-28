@@ -4,14 +4,18 @@
 ## Brief Use Case
 - **Manage Users**: Admin can view, edit, and delete user accounts.
 - **Manage Deals**: Admin can approve, reject, or remove deals from the platform.
+- **Manage Investments**: Admin can view and delete investments.
+- **Manage Data** Rooms: Admin can view and delete data rooms.
+- **Manage Meetings**: Admin can view and delete meetings.
 - **View Dashboard**: Admin can access an overview of platform activities and metrics.
 - **Browse Deals**: Investors can view and filter available startup deals.
 - **Make Investment**: Investors can process investments in selected startups.
-- **Access Data Room**: Investors can view sensitive information about startups they're interested in.
+- **Access Data** Room: Investors can view sensitive information about startups they're interested in.
 - **Schedule Meeting**: Both investors and startups can arrange meetings with each other.
 - **Create Deal**: Startups can create and publish new investment opportunities.
-- **Manage Data Room**: Startups can update and control access to their private data room.
+- **Manage Data** Room: Startups can update and control access to their private data room.
 - **View Investments**: Both investors and startups can track investments and their performance.
+- **Manage Profile**: All users can update their profile information.
 - **Authenticate**: All users must log in to access the platform.
 
 ## Casual Use Case
