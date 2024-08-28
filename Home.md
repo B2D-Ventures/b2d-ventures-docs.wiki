@@ -10,7 +10,6 @@ This Wiki is an archive of the B2D Ventures project documentation.
 - [[Project Proposal|Project Proposal]]
 - [Proposal Presentation](https://www.canva.com/design/DAGNP4I3WVE/hhMvNn47hpM4HXgChWe1SA/edit?utm_content=DAGNP4I3WVE&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 - [[Development Plan]]
-- [[Use Case]]
 - [[User Stories]]
 - [[Vision Statement]]
 
