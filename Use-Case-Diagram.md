@@ -121,23 +121,6 @@
 - Data loading error: System displays cached data with update time
 - Unusual activity detected: System alerts admin of suspicious patterns
 
-### Manage Investments (Admin)
-
-**Main success scenario**:
-1. Admin navigates to the "Manage Investments" section
-2. System displays a list of all current investments
-3. Admin can filter investments by status, date, or amount
-4. Admin selects a specific investment to review
-5. System shows detailed information about the investment
-6. Admin verifies the investment details and compliance
-7. Admin approves the investment if everything is in order
-8. System updates the investment status and notifies relevant parties
-9. Admin can add notes or flag the investment if needed
-
-**Alternative scenarios**:
-- Compliance issue: Admin flags investment for further review
-- Investment cancellation: Admin processes cancellation and updates status
-
 ### Manage Meetings (Admin)
 
 **Main success scenario**:
