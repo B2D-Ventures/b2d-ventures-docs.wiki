@@ -36,6 +36,125 @@
 - **User not found**: System notifies admin that the account doesn't exist, and admin returns to the user list.
 - **Insufficient permissions**: System notifies admin of insufficient permissions for the chosen action, and admin is returned to the user details view.
 
+### Browse Deals (Investor)
+
+**Main success scenario**:
+1. Investor logs into their account on the platform
+2. Investor navigates to the "Browse Deals" section
+3. System displays a list of available startup deals
+4. Investor uses filters to narrow down deals based on preferences
+5. Investor clicks on a deal that interests them
+6. System displays detailed information about the selected startup
+7. Investor reviews the startup's business model, financials, and fundraising goals
+8. Investor decides to save the deal for later consideration
+9. System confirms the deal has been added to the investor's saved list
+
+**Alternative scenarios**:
+- No deals match filters: System suggests broadening the search criteria
+- Technical glitch: System displays an error message and prompts to try again later
+
+### Access Data Room (Investor)
+
+**Main success scenario**:
+1. Investor selects a startup they're interested in from their saved deals
+2. Investor requests access to the startup's data room
+3. System notifies the startup of the access request
+4. Startup approves the investor's request
+5. System notifies the investor that access has been granted
+6. Investor clicks on the "Access Data Room" button
+7. System verifies the investor's credentials
+8. Data room opens, displaying sensitive startup information
+9. Investor reviews the confidential documents and data
+
+**Alternative scenarios**:
+- Access denied: System notifies the investor of denial
+- Timeout: System logs out inactive investor for security reasons
+
+### View Investments (Investor and Startup)
+
+**Main success scenario**:
+1. User (Investor or Startup) logs into their account
+2. User navigates to the "My Investments" section
+3. System displays a list of current investments
+4. User selects a specific investment to view details
+5. System shows comprehensive information about the investment
+6. For Investors: System displays the startup's progress and returns
+7. For Startups: System shows a list of investors and total funds raised
+8. User can sort or filter investments based on various criteria
+
+**Alternative scenarios**:
+- No investments: System encourages browsing deals or setting up profile
+- Data discrepancy: System provides option to report issue to support
+
+### Manage Profile (All Users)
+
+**Main success scenario**:
+1. User logs into their account
+2. User clicks on their profile icon or "Manage Profile" option
+3. System displays the user's current profile information
+4. User selects "Edit Profile"
+5. System presents editable fields for various profile sections
+6. User makes desired changes to their information
+7. User uploads or updates their profile picture
+8. User clicks "Save Changes"
+9. System validates the input
+10. System updates the user's profile with the new information
+11. System confirms successful profile update
+
+**Alternative scenarios**:
+- Invalid input: System prompts user to correct highlighted fields
+- Upload error: System notifies user and keeps current picture
+
+### View Dashboard (Admin)
+
+**Main success scenario**:
+1. Admin logs into the administrative account
+2. System displays the main admin dashboard
+3. Dashboard shows key metrics
+4. Admin scrolls through different sections of the dashboard
+5. Admin clicks on a specific metric for more detailed information
+6. System generates a detailed report for the selected metric
+7. Admin reviews the report and identifies areas needing attention
+8. Admin can export the report if needed
+
+**Alternative scenarios**:
+- Data loading error: System displays cached data with update time
+- Unusual activity detected: System alerts admin of suspicious patterns
+
+### Manage Investments (Admin)
+
+**Main success scenario**:
+1. Admin navigates to the "Manage Investments" section
+2. System displays a list of all current investments
+3. Admin can filter investments by status, date, or amount
+4. Admin selects a specific investment to review
+5. System shows detailed information about the investment
+6. Admin verifies the investment details and compliance
+7. Admin approves the investment if everything is in order
+8. System updates the investment status and notifies relevant parties
+9. Admin can add notes or flag the investment if needed
+
+**Alternative scenarios**:
+- Compliance issue: Admin flags investment for further review
+- Investment cancellation: Admin processes cancellation and updates status
+
+### Manage Meetings (Admin)
+
+**Main success scenario**:
+1. Admin accesses the "Manage Meetings" section
+2. System displays a calendar view of all scheduled meetings
+3. Admin can filter meetings by date, participants, or status
+4. Admin selects a specific meeting to view details
+5. System shows information about the meeting
+6. Admin can edit meeting details if necessary
+7. Admin can approve or reschedule pending meeting requests
+8. System sends notifications to participants about any changes
+9. Admin can generate a report of upcoming meetings
+
+**Alternative scenarios**:
+- Double booking: System alerts admin of scheduling conflict
+- Cancellation request: Admin processes request and notifies participants
+
 ## Fully Dressed Use Case
 
 ### Create Deal (Startup)
