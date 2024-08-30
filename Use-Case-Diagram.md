@@ -14,7 +14,6 @@
 - **Create Deal**: Startups can create and publish new investment opportunities for admin approval.
 - **Manage Data Room**: Startups can update and control their private data room content.
 - **View Investments**: Both investors and startups can track investments and their performance.
-- **Manage Profile**: All users can update their profile information.
 - **Authenticate**: All users must log in using Google SSO to access the platform.
 
 ## Casual Use Case
