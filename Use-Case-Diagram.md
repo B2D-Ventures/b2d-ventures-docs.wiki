@@ -363,34 +363,32 @@
     - Reliability: Autosave feature to prevent data loss during creation
 - **Frequency of Occurrence**: Several times daily across all startups
 
-### Manage Data Room (Startup)
+### Manage Data Room (Admin)
 
-- **Primary Actor**: Startup
+- **Primary Actor**: Admin
 - **Stakeholders**: 
-    - Startup (managing the data room)
+    - Admin (managing access to the data room)
+    - Startup (providing content for the data room)
     - Investors (accessing the data room)
     - Platform (hosting and securing the data room)
 - **Preconditions**: 
-    - Startup is logged in and authenticated
+    - Admin is logged in and authenticated
     - Startup has an active deal on the platform
 - **Success Guarantee**:
-    - Data room content is successfully updated or access is modified
+    - Data room access requests are properly managed and content is securely maintained
 - **Main Success Scenario**:
-    1. Startup accesses their deal's data room management section
-    2. System displays current data room contents and access list
-    3. Startup chooses to add, remove, or update documents
-    4. If adding, startup uploads new documents and sets access levels
-    5. If removing, startup selects documents to remove and confirms
-    6. If updating, startup replaces existing documents with new versions
-    7. Startup reviews and modifies investor access to the data room
-    8. System applies all changes to the data room
-    9. System notifies relevant investors via email of any changes to their access
-    10. System confirms successful updates to the startup
+    1. Admin accesses the data room management section
+    2. System displays a list of pending access requests from investors
+    3. Admin reviews each request, considering the investor's profile and relevance to the startup
+    4. Admin approves or rejects each request
+    5. System updates access permissions based on admin decisions
+    6. System notifies investors of the decision via email
+    7. System confirms successful updates to the admin
 - **Extensions**:
-    - **3a. Startup chooses to modify access settings**:
-        1. System displays current access settings for each investor
-        2. Startup modifies access as needed
-        3. System applies new access settings
+    - **3a. Admin needs more information about an investor:
+        1. Admin requests additional information from the investor
+        2. System notifies investor to provide more details
+        3. Admin reviews updated information before making a decision
     - **4a. Document upload fails**:
         1. System notifies startup via email of upload failure
         2. Startup retries upload or cancels the addition
