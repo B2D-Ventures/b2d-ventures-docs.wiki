@@ -18,12 +18,6 @@
 
 ## Casual Use Case
 
-### Manage Users (Admin)
-| Aspect | Description |
-|--------|-------------|
-| Main success scenario | 1. Admin logs into the administrative dashboard<br>2. Admin navigates to the user management section<br>3. Admin views a list of all user accounts<br>4. Admin selects a specific user account to manage<br>5. Admin chooses to edit or delete the user account<br>6. Admin makes necessary changes or confirms deletion<br>7. System applies the changes and updates the user database<br>8. Admin receives confirmation of the successful action |
-| Alternative scenarios | - **User not found**: System notifies admin via email that the account doesn't exist, and admin returns to the user list.<br>- **Insufficient permissions**: The system notifies the admin via email of insufficient permissions for the chosen action, and the admin is returned to the user details view. |
-
 ### Browse Deals (Investor)
 | Aspect | Description |
 |--------|-------------|
