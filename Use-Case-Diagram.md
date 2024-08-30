@@ -106,6 +106,22 @@
 - Double booking: System alerts admin of scheduling conflict
 - Cancellation request: Admin processes request and notifies participants via email
 
+
+
+
+## Casual Use Cases
+
+| Use Case | Actor | Main Success Scenario | Alternative Scenarios |
+|----------|-------|------------------------|------------------------|
+| Manage Users | Admin | 1. Admin logs into the administrative dashboard<br>2. Admin navigates to the user management section<br>3. Admin views a list of all user accounts<br>4. Admin selects a specific user account to manage<br>5. Admin chooses to edit or delete the user account<br>6. Admin makes necessary changes or confirms deletion<br>7. System applies the changes and updates the user database<br>8. Admin receives confirmation of the successful action | - User not found: System notifies admin via email that the account doesn't exist, and admin returns to the user list.<br>- Insufficient permissions: The system notifies the admin via email of insufficient permissions for the chosen action, and the admin is returned to the user details view. |
+| Browse Deals | Investor | 1. Investor logs into their account on the platform<br>2. Investor navigates to the "Browse Deals" section<br>3. The system displays a list of available startup deals<br>4. Investor uses filters to narrow down deals based on preferences<br>5. Investor clicks on a deal that interests them<br>6. The system displays detailed information about the selected deal<br>7. Investor reviews the deal's financials and fundraising goals | - No deals match filters: The system suggests broadening the search criteria<br>- Technical glitch: The system displays an error message and prompts to try again later |
+| Access Data Room | Investor | 1. The investor selects a startup from browsing and sees the deal's detail<br>2. The investor requests access to the startup's data room<br>3. The system notifies the admin via email of the access request<br>4. Admin approves the investor's request<br>5. The data room automatically sends to the investor via email<br>6. Investor reviews the confidential documents and data | - Access denied: The investor will not be able to see the data room |
+| View Investments | Investor and Startup | 1. User (Investor or Startup) logs into their account<br>2. The user navigates to the "My Investments" section<br>3. The system displays a list of current investments<br>4. The user selects a specific investment to view details<br>5. System shows comprehensive information about the investment<br>6. For Investors: The system displays the startup's progress and returns<br>7. For Startups: The system shows a list of investors and the total funds raised | - No investments: System encourages browsing deals or setting up a profile<br>- Data discrepancy: The system provides an option to report issues to support |
+| View Dashboard | Admin | 1. Admin logs into the administrative account<br>2. System displays the main admin dashboard<br>3. Dashboard shows key metrics<br>4. Admin scrolls through different sections of the dashboard<br>5. Admin clicks on a specific metric for more detailed information | - Data loading error: System displays cached data with update time<br>- Unusual activity detected: System alerts admin of suspicious patterns |
+| Manage Meetings | Admin | 1. Admin accesses the "Manage Meetings" section<br>2. The system displays a table view of all scheduled meetings<br>3. Admin can filter meetings by date, participants, or status<br>4. Admin can edit meeting details if necessary<br>5. The system sends notifications to participants about any changes | - Double booking: System alerts admin of scheduling conflict<br>- Cancellation request: Admin processes request and notifies participants via email |
+
+
+
 ## Fully Dressed Use Case
 
 ### Create Deal (Startup)
