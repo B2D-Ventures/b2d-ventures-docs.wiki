@@ -23,30 +23,35 @@
 |--------|-------------|
 | Main success scenario | 1. Investor logs into their account on the platform<br>2. Investor navigates to the "Browse Deals" section<br>3. The system displays a list of available startup deals<br>4. Investor uses filters to narrow down deals based on preferences<br>5. Investor clicks on a deal that interests them<br>6. The system displays detailed information about the selected deal<br>7. Investor reviews the deal's financials and fundraising goals |
 | Alternative scenarios | - No deals match filters: The system suggests broadening the search criteria<br>- Technical glitch: The system displays an error message and prompts to try again later |
+| Image | ![investor_browse_deal.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/images/investor_browse_deal.png) |
 
 ### Access Data Room (Investor)
 | Aspect | Description |
 |--------|-------------|
 | Main success scenario | 1. The investor selects a startup from browsing and sees the deal's detail<br>2. The investor requests access to the startup's data room<br>3. The system notifies the admin via email of the access request<br>4. Admin approves the investor's request<br>5. The data room automatically sends to the investor via email<br>6. Investor reviews the confidential documents and data |
 | Alternative scenarios | - Access denied: The investor will not be able to see the data room |
+| Image | ![investor_access_dataroom.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/images/investor_access_dataroom.png) |
 
 ### View Investments (Investor and Startup)
 | Aspect | Description |
 |--------|-------------|
 | Main success scenario | 1. User (Investor or Startup) logs into their account<br>2. The user navigates to the "My Investments" section<br>3. The system displays a list of current investments<br>4. The user selects a specific investment to view details<br>5. System shows comprehensive information about the investment<br>6. For Investors: The system displays the startup's progress and returns<br>7. For Startups: The system shows a list of investors and the total funds raised |
 | Alternative scenarios | - No investments: System encourages browsing deals or setting up a profile<br>- Data discrepancy: The system provides an option to report issues to support |
+| Image | ![both_view_investments.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/images/both_view_investments.png) |
 
 ### View Dashboard (Admin)
 | Aspect | Description |
 |--------|-------------|
 | Main success scenario | 1. Admin logs into the administrative account<br>2. System displays the main admin dashboard<br>3. Dashboard shows key metrics<br>4. Admin scrolls through different sections of the dashboard<br>5. Admin clicks on a specific metric for more detailed information |
 | Alternative scenarios | - Data loading error: System displays cached data with update time<br>- Unusual activity detected: System alerts admin of suspicious patterns |
+| Image | ![admin_view_dashboard.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/images/admin_view_dashboard.png) |
 
 ### Manage Meetings (Admin)
 | Aspect | Description |
 |--------|-------------|
 | Main success scenario | 1. Admin accesses the "Manage Meetings" section<br>2. The system displays a table view of all scheduled meetings<br>3. Admin can filter meetings by date, participants, or status<br>4. Admin can edit meeting details if necessary<br>5. The system sends notifications to participants about any changes |
 | Alternative scenarios | - Double booking: System alerts admin of scheduling conflict<br>- Cancellation request: Admin processes request and notifies participants via email |
+| Image | ![admin_manage_meeting.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/images/admin_manage_meeting.png) |
 
 
 ## Fully Dressed Use Case
@@ -63,6 +68,7 @@
 | Special Requirements | - Functionality: The system must integrate with the legal agreement system.<br>- Usability: The deal creation interface must be intuitive, with clear guidance on required information.<br>- Reliability: Deal information must be saved incrementally to prevent data loss.<br>- Performance: Deal creation and submission should be completed within 2 minutes.<br>- Supportability: The deal creation module must be easily updatable to accommodate changing regulations or platform requirements.<br>- Security: All deal information must be encrypted in transit and at rest. |
 | Frequency of Occurrence | Expected to occur several times daily across all startups on the platform. |
 | Open Issues | - Define specific criteria for admin approval of deals.<br>- Determine the process for updating deals after initial creation.<br>- Establish limits on the number of active deals a startup can have. |
+| Image | ![startup_create_deal.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/images/startup_create_deal.png) |
 
 ### Manage Users (Admin)
 | Aspect | Description |
@@ -75,6 +81,7 @@
 | Extensions | - **4a. User account not found**:<br>  1. System notifies admin via email that the account doesn't exist<br>  2. Admin returns to the user list<br>- **5a. Admin lacks permission for the chosen action**:<br>  1. System notifies admin via email of insufficient permissions<br>  2. Admin is returned to the user details view |
 | Special Requirements | - Security: All user data must be encrypted in transit and at rest<br>- Performance: User management actions should be completed within 5 seconds<br>- Usability: The interface should provide clear confirmation for irreversible actions like deletion<br>- Reliability: Changes must be logged for audit purposes |
 | Frequency of Occurrence | Multiple times daily |
+| Image | ![admin_manage_user.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/images/admin_manage_user.png) |
 
 ### Manage Deals (Admin)
 | Aspect | Description |
@@ -87,6 +94,7 @@
 | Extensions | - **5a. Incomplete deal information**:<br>  1. Admin flags the deal as incomplete<br>  2. System notifies the startup via email to provide additional information<br>  3. Deal remains in pending status<br>- **6a. Admin requires more information**:<br>  1. Admin requests additional information from the startup<br>  2. System notifies the startup via email of the request<br>  3. Deal remains in pending status until information is provided |
 | Special Requirements | - Security: All deal data must be encrypted in transit and at rest<br>- Performance: Deal management actions should complete within 10 seconds<br>- Usability: Interface should provide clear differentiation between pending and active deals<br>- Reliability: All admin actions on deals must be logged for audit purposes |
 | Frequency of Occurrence | Multiple times daily |
+| Image | ![admin_manage_deal.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/images/admin_manage_deal.png) |
 
 ### Make Investment (Investor)
 | Aspect | Description |
@@ -99,6 +107,7 @@
 | Extensions | - **4a. Investor already has data room access**:<br>  1. System skips steps 4-5 and proceeds to step 6<br>- **7a. Investment amount is below the minimum requirement**:<br>  1. System informs the investor of the minimum investment amount<br>  2. Investor adjusts the investment amount or cancels the transaction<br>- **9a. Investor has insufficient funds**:<br>  1. System notifies the investor of insufficient funds<br>  2. Investor adds funds to their account or cancels the transaction |
 | Special Requirements | - Security: All financial transactions must be encrypted and securely processed<br>- Performance: Investment processing should complete within 30 seconds<br>- Usability: Clear confirmation and summary of the investment details before final confirmation<br>- Reliability: Transaction details must be logged and a receipt generated for both parties |
 | Frequency of Occurrence | Multiple times daily |
+| Image | ![investor_make_investment.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/images/investor_make_investment.png) |
 
 ### Schedule Meeting (Investor)
 | Aspect | Description |
@@ -111,6 +120,7 @@
 | Extensions | - **6a. Other party rejects the meeting request**:<br>  1. System notifies the initiating party via email of the rejection<br>  2. Initiating party can propose a new time or cancel the meeting request<br>- **6b. Other party proposes a different time**:<br>  1. System notifies the initiating party via email of the counterproposal<br>  2. Initiating party can accept, reject, or propose another time |
 | Special Requirements | - Integration: The system should integrate with common calendar applications<br>- Usability: Interface should clearly show availability and conflicting time slots<br>- Performance: Meeting scheduling actions should complete within 5 seconds<br>- Reliability: Meeting notifications must be sent through multiple channels (email, in-app) to ensure receipt |
 | Frequency of Occurrence | Multiple times daily |
+| Image | ![investor_schedule_meeting.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/images/investor_schedule_meeting.png) |
 
 ### Create Deal (Startup)
 | Aspect | Description |
@@ -123,6 +133,7 @@
 | Extensions | - **3a. Incomplete information**:<br>  1. System highlights missing required fields<br>  2. Startup completes the missing information<br>- **4a. Invalid funding levels or returns**:<br>  1. System notifies startup via email of unacceptable values<br>  2. Startup adjusts the values to meet platform requirements<br>- **5a. Document upload failure**:<br>  1. System notifies startup via email of upload failure<br>  2. Startup retries upload or skips for later<br>- **6a. Information validation fails**:<br>  1. System highlights fields that need correction<br>  2. Startup corrects the information and resubmits |
 | Special Requirements | - Security: All deal information must be encrypted in transit and at rest<br>- Performance: Deal creation process should complete within 5 minutes<br>- Usability: Clear guidance and tooltips for each section of the deal creation form<br>- Reliability: Autosave feature to prevent data loss during creation |
 | Frequency of Occurrence | Several times daily across all startups |
+| Image | ![startup_create_deal.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/images/startup_create_deal.png) |
 
 ### Manage Data Room (Admin)
 | Aspect | Description |
@@ -135,6 +146,7 @@
 | Extensions | - **3a. Admin needs more information about an investor:**<br>  1. Admin requests additional information from the investor<br>  2. System notifies investor to provide more details<br>  3. Admin reviews updated information before making a decision<br>- **4a. Document upload fails**:<br>  1. System notifies startup via email of upload failure<br>  2. Startup retries upload or cancels the addition |
 | Special Requirements | - Security: All documents must be encrypted and access tightly controlled<br>- Performance: Document uploads should process within 30 seconds<br>- Usability: Clear organization of documents and intuitive access management interface<br>- Reliability: Version control for updated documents, with ability to revert changes |
 | Frequency of Occurrence | Multiple times weekly per active startup |
+| Image | ![startup_create_dataroom.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/images/startup_create_dataroom.png) |
 
 ### Authenticate (All Users)
 | Aspect | Description |
@@ -147,3 +159,4 @@
 | Extensions | - **5a. Invalid Google credentials**:<br>  1. Google displays error message<br>  2. User is prompted to try again or recover their Google account<br>- **7a. User denies permission for email and calendar access**:<br>  1. System informs user that these permissions are required to use the platform<br>  2. User is given option to go back and accept permissions or cancel login process<br>- **9a. Token verification fails**:<br>  1. System logs the failure<br>  2. User is redirected back to the login page with an error message<br>- **10a. Not the user's first login**:<br>  1. System skips the role selection step<br>  2. System retrieves the user's previously selected role<br>  3. System proceeds to grant access based on the existing role |
 | Special Requirements | - Security: All authentication attempts must use secure protocols (HTTPS)<br>- Performance: Authentication process should complete within 5 seconds<br>- Usability: Clear instructions for Google SSO login and permission granting<br>- Reliability: Implement fallback authentication method in case of Google service disruption |
 | Frequency of Occurrence | Multiple times daily for each user |
+| Image | ![all_authentication.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/images/all_authentication.png) |
