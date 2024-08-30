@@ -2,7 +2,7 @@
 
 
 ## Brief Use Case
-- **Manage Users**: Admin can view, edit, and delete user accounts.
+- **Manage Users**: Admin can view and delete user accounts.
 - **Manage Deals**: Admin can approve, reject, or remove deals from the platform.
 - **Manage Investments**: Admin can view and delete investments.
 - **Manage Data** Rooms: Admin can view and delete data rooms.
@@ -33,8 +33,8 @@
 8. Admin receives confirmation of the successful action
 
 **Alternative scenarios**:
-- **User not found**: System notifies admin that the account doesn't exist, and admin returns to the user list.
-- **Insufficient permissions**: The system notifies the admin of insufficient permissions for the chosen action, and the admin is returned to the user details view.
+- **User not found**: System notifies admin via email that the account doesn't exist, and admin returns to the user list.
+- **Insufficient permissions**: The system notifies the admin via email of insufficient permissions for the chosen action, and the admin is returned to the user details view.
 
 ### Browse Deals (Investor)
 
@@ -45,7 +45,7 @@
 4. Investor uses filters to narrow down deals based on preferences
 5. Investor clicks on a deal that interests them
 6. The system displays detailed information about the selected deal
-7. Investor reviews the deal's financials, and fundraising goals
+7. Investor reviews the deal's financials and fundraising goals
 
 **Alternative scenarios**:
 - No deals match filters: The system suggests broadening the search criteria
@@ -54,15 +54,15 @@
 ### Access Data Room (Investor)
 
 **Main success scenario**:
-1. Investor selects a startup from browsing and see the deal's detail
+1. The investor selects a startup from browsing and sees the deal's detail
 2. The investor requests access to the startup's data room
-3. System notifies the admin of the access request
+3. The system notifies the admin via email of the access request
 4. Admin approves the investor's request
-5. The data room automatically send to the investor via email
+5. The data room automatically sends to the investor via email
 6. Investor reviews the confidential documents and data
 
 **Alternative scenarios**:
-- Access denied: The investor will not able to see the data room
+- Access denied: The investor will not be able to see the data room
 
 
 ### View Investments (Investor and Startup)
@@ -98,14 +98,14 @@
 
 **Main success scenario**:
 1. Admin accesses the "Manage Meetings" section
-2. System displays a table view of all scheduled meetings
+2. The system displays a table view of all scheduled meetings
 3. Admin can filter meetings by date, participants, or status
 4. Admin can edit meeting details if necessary
 5. The system sends notifications to participants about any changes
 
 **Alternative scenarios**:
 - Double booking: System alerts admin of scheduling conflict
-- Cancellation request: Admin processes request and notifies participants
+- Cancellation request: Admin processes request and notifies participants via email
 
 ## Fully Dressed Use Case
 
@@ -168,37 +168,34 @@
     1. Admin accesses the user management section of the administrative dashboard
     2. System displays a list of all user accounts
     3. Admin selects a user account to manage
-    4. System displays detailed information about the selected user
-    5. Admin chooses to edit or delete the user account
-    6. If editing, the admin makes necessary changes to user information
-    7. If deleting, the admin confirms the deletion
+    5. Admin chooses to delete the user account
+    7. The admin confirms the deletion
     8. System applies the changes and updates the user database
     9. System confirms successful action to the admin
 - **Extensions**:
     - **4a. User account not found**:
-        1. System notifies admin that the account doesn't exist
+        1. System notifies admin via email that the account doesn't exist
         2. Admin returns to the user list
     - **5a. Admin lacks permission for the chosen action**:
-        1. System notifies admin of insufficient permissions
+        1. System notifies admin via email of insufficient permissions
         2. Admin is returned to the user details view
 - **Special Requirements**:
     - Security: All user data must be encrypted in transit and at rest
-    - Performance: User management actions should complete within 5 seconds
-    - Usability: Interface should provide clear confirmation for irreversible actions like deletion
+    - Performance: User management actions should be completed within 5 seconds
+    - Usability: The interface should provide clear confirmation for irreversible actions like deletion
     - Reliability: Changes must be logged for audit purposes
 - **Frequency of Occurrence**: Multiple times daily
-
 - **Extensions**:
     - **4a. User account not found**:
-        1. System notifies admin that the account doesn't exist
+        1. System notifies admin via email that the account doesn't exist
         2. Admin returns to the user list
     - **5a. Admin lacks permission for the chosen action**:
-        1. System notifies admin of insufficient permissions
+        1. System notifies admin via email of insufficient permissions
         2. Admin is returned to the user details view
 - **Special Requirements**:
     - Security: All user data must be encrypted in transit and at rest
-    - Performance: User management actions should complete within 5 seconds
-    - Usability: Interface should provide clear confirmation for irreversible actions like deletion
+    - Performance: User management actions should be completed within 5 seconds
+    - Usability: The interface should provide clear confirmation for irreversible actions like deletion
     - Reliability: Changes must be logged for audit purposes
 - **Frequency of Occurrence**: Multiple times daily
 
@@ -217,25 +214,23 @@
     - Deals are successfully approved, rejected, or removed from the platform
 - **Main Success Scenario**:
     1. Admin accesses the deal management section of the administrative dashboard
-    2. System displays a list of all deals, highlighting those pending approval
+    2. The system displays a list of all deals
     3. Admin selects a deal to review
-    4. System displays detailed information about the selected deal
-    5. Admin reviews the deal information and associated documents
     6. Admin decides to approve, reject, or remove the deal
     7. If approving, admin confirms approval and the deal becomes visible to investors
     8. If rejecting, admin provides a reason for rejection
     9. If removing, admin confirms removal of an existing deal
     10. System applies the action and updates the deal database
-    11. System notifies the relevant startup of the admin's decision
+    11. System notifies the relevant startup via email of the admin's decision via email
     12. System confirms successful action to the admin
 - **Extensions**:
     - **5a. Incomplete deal information**:
         1. Admin flags the deal as incomplete
-        2. System notifies the startup to provide additional information
+        2. System notifies the startup via email to provide additional information
         3. Deal remains in pending status
     - **6a. Admin requires more information**:
         1. Admin requests additional information from the startup
-        2. System notifies the startup of the request
+        2. System notifies the startup via email of the request
         3. Deal remains in pending status until information is provided
 - **Special Requirements**:
     - Security: All deal data must be encrypted in transit and at rest
@@ -270,10 +265,9 @@
     7. Investor decides on the investment amount
     8. System verifies the investment amount meets the minimum requirement
     9. Investor confirms the investment
-    10. System processes the investment, applying the 3% platform fee
+    10. System processes the investment, applying the 3% platform fee (deducted from the startup fund)
     11. System updates both the investor's and startup's portfolios
-    12. System generates a confirmation of the investment for both parties
-    13. System notifies the startup of the new investment
+    12. System notifies the startup via email of the new investment
 - **Extensions**:
     - **4a. Investor already has data room access**:
         1. System skips steps 4-5 and proceeds to step 6
@@ -294,8 +288,8 @@
 
 - **Primary Actor**: Investor or Startup
 - **Stakeholders**: 
-    - Investor (scheduling or being invited to a meeting)
-    - Startup (scheduling or being invited to a meeting)
+    - Investor (scheduling)
+    - Startup (being invited to a meeting)
     - Platform (facilitating the meeting scheduling)
 - **Preconditions**: 
     - Both parties are registered and authenticated on the platform
@@ -303,21 +297,21 @@
 - **Success Guarantee**:
     - A meeting is successfully scheduled and both parties are notified
 - **Main Success Scenario**:
-    1. Initiating party (Investor or Startup) accesses the meeting scheduler
+    1. Investor accesses the meeting scheduler
     2. System displays available time slots based on both parties' calendars
     3. Initiating party selects a preferred time slot
     4. Initiating party adds meeting details (topic, duration, virtual/in-person)
-    5. System sends a meeting request to the other party
-    6. Other party receives and reviews the meeting request
-    7. Other party accepts the meeting request
+    5. System sends a meeting request to the startup
+    6. Startup receives and reviews the meeting request
+    7. Startup accepts the meeting request
     8. System confirms the meeting and adds it to both parties' calendars
-    9. System sends meeting details and any necessary links to both parties
+
 - **Extensions**:
     - **6a. Other party rejects the meeting request**:
-        1. System notifies the initiating party of the rejection
+        1. System notifies the initiating party via email of the rejection
         2. Initiating party can propose a new time or cancel the meeting request
     - **6b. Other party proposes a different time**:
-        1. System notifies the initiating party of the counterproposal
+        1. System notifies the initiating party via email of the counterproposal
         2. Initiating party can accept, reject, or propose another time
 - **Special Requirements**:
     - Integration: The system should integrate with common calendar applications
@@ -327,7 +321,6 @@
 - **Frequency of Occurrence**: Multiple times daily
 
 ### Create Deal (Startup)
-
 - **Primary Actor**: Startup
 - **Stakeholders**: 
     - Startup (creating the deal)
@@ -348,17 +341,17 @@
     6. System validates all entered information
     7. Startup reviews and confirms deal details
     8. System saves the deal and marks it for admin review
-    9. System notifies admin of a new deal requiring approval
+    9. System notifies admin via email of a new deal requiring approval
     10. System confirms successful deal creation to the startup
 - **Extensions**:
     - **3a. Incomplete information**:
         1. System highlights missing required fields
         2. Startup completes the missing information
     - **4a. Invalid funding levels or returns**:
-        1. System notifies startup of unacceptable values
+        1. System notifies startup via email of unacceptable values
         2. Startup adjusts the values to meet platform requirements
     - **5a. Document upload failure**:
-        1. System notifies startup of upload failure
+        1. System notifies startup via email of upload failure
         2. Startup retries upload or skips for later
     - **6a. Information validation fails**:
         1. System highlights fields that need correction
@@ -391,7 +384,7 @@
     6. If updating, startup replaces existing documents with new versions
     7. Startup reviews and modifies investor access to the data room
     8. System applies all changes to the data room
-    9. System notifies relevant investors of any changes to their access
+    9. System notifies relevant investors via email of any changes to their access
     10. System confirms successful updates to the startup
 - **Extensions**:
     - **3a. Startup chooses to modify access settings**:
@@ -399,7 +392,7 @@
         2. Startup modifies access as needed
         3. System applies new access settings
     - **4a. Document upload fails**:
-        1. System notifies startup of upload failure
+        1. System notifies startup via email of upload failure
         2. Startup retries upload or cancels the addition
 - **Special Requirements**:
     - Security: All documents must be encrypted and access tightly controlled
@@ -433,11 +426,11 @@
         3. System sends a password reset link to the user's email
         4. User resets password and returns to login
     - **5a. Invalid credentials**:
-        1. System notifies user of login failure
+        1. System notifies user via email of login failure
         2. System prompts user to try again or reset password
         3. System logs the failed login attempt
     - **5b. Account locked due to multiple failed attempts**:
-        1. System notifies user that the account is temporarily locked
+        1. System notifies user via email that the account is temporarily locked
         2. System provides instructions for account recovery
         3. System logs the account lock event
 - **Special Requirements**:
@@ -446,9 +439,3 @@
     - Usability: Clear error messages for failed login attempts
     - Reliability: Implement multi-factor authentication for enhanced security
 - **Frequency of Occurrence**: Multiple times daily for each user
-
-
-
-
-
-
