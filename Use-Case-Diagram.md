@@ -405,35 +405,44 @@
 - **Stakeholders**: 
     - User (attempting to authenticate)
     - Platform (verifying user credentials and granting access)
+    - Google (providing SSO authentication)
 - **Preconditions**: 
-    - User has a registered account on the platform
+    - User has a Google account
 - **Success Guarantee**:
-    - User is successfully authenticated and granted appropriate access to the platform
+    - User is successfully authenticated via Google SSO and granted appropriate access to the platform
+    - User has agreed to provide access to their email and calendar
 - **Main Success Scenario**:
     1. User navigates to the platform login page
-    2. System presents login form
-    3. User enters their username/email and password
-    4. User submits the login form
-    5. System verifies the credentials
-    6. System grants access and redirects user to their appropriate dashboard
-    7. System logs the successful login attempt
+    2. System presents Google SSO login option
+    3. User selects Google SSO login
+    4. System redirects user to Google's authentication page
+    5. User enters their Google credentials and submits
+    6. Google authenticates the user and asks for permission to share email and calendar access with the platform
+    7. User agrees to share email and calendar access
+    8. Google redirects user back to the platform with authentication token
+    9. System verifies the token with Google
+    10. If it's the user's first login, system prompts user to select a role (Investor or Startup)
+    11. User selects their role
+    12. System records the user's role selection
+    13. System grants access and redirects user to their appropriate dashboard based on their role
+    14. System logs the successful login attempt
 - **Extensions**:
-    - **3a. User selects "Forgot Password"**:
-        1. System presents password reset form
-        2. User enters their email address
-        3. System sends a password reset link to the user's email
-        4. User resets password and returns to login
-    - **5a. Invalid credentials**:
-        1. System notifies user via email of login failure
-        2. System prompts user to try again or reset password
-        3. System logs the failed login attempt
-    - **5b. Account locked due to multiple failed attempts**:
-        1. System notifies user via email that the account is temporarily locked
-        2. System provides instructions for account recovery
-        3. System logs the account lock event
+    - **5a. Invalid Google credentials**:
+        1. Google displays error message
+        2. User is prompted to try again or recover their Google account
+    - **7a. User denies permission for email and calendar access**:
+        1. System informs user that these permissions are required to use the platform
+        2. User is given option to go back and accept permissions or cancel login process
+    - **9a. Token verification fails**:
+        1. System logs the failure
+        2. User is redirected back to the login page with an error message
+    - **10a. Not the user's first login**:
+        1. System skips the role selection step
+        2. System retrieves the user's previously selected role
+        3. System proceeds to grant access based on the existing role
 - **Special Requirements**:
-    - Security: All authentication attempts must be encrypted and use secure protocols (HTTPS)
-    - Performance: Authentication process should complete within 3 seconds
-    - Usability: Clear error messages for failed login attempts
-    - Reliability: Implement multi-factor authentication for enhanced security
+    - Security: All authentication attempts must use secure protocols (HTTPS)
+    - Performance: Authentication process should complete within 5 seconds
+    - Usability: Clear instructions for Google SSO login and permission granting
+    - Reliability: Implement fallback authentication method in case of Google service disruption
 - **Frequency of Occurrence**: Multiple times daily for each user
