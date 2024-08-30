@@ -107,7 +107,7 @@
 | Special Requirements | - Security: All financial transactions must be encrypted and securely processed<br>- Performance: Investment processing should complete within 30 seconds<br>- Usability: Clear confirmation and summary of the investment details before final confirmation<br>- Reliability: Transaction details must be logged and a receipt generated for both parties |
 | Frequency of Occurrence | Multiple times daily |
 
-### Schedule Meeting (Investor and Startup)
+### Schedule Meeting (Investor)
 | Aspect | Description |
 |--------|-------------|
 | Primary Actor | Investor or Startup |
