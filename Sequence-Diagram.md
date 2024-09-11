@@ -2,71 +2,134 @@
 
 ## Admin Operations
 
-### admin_delete_deal
+### Admin Delete Deal
+
+Admin deletes a deal from the platform
+
 ![admin_delete_deal.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/sequence_diagrams/admin/admin_delete_deal.png)
 
-### admin_delete_investment
+### Admin Delete Investment
+
+Admin removes an investment record
+
 ![admin_delete_investment.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/sequence_diagrams/admin/admin_delete_investment.png)
 
-### admin_delete_user
+### Admin Delete User
+
+Admin removes a user account from the system
+
 ![admin_delete_user.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/sequence_diagrams/admin/admin_delete_user.png)
 
-### admin_list_all_users
+### Admin List All Users
+
+Admin retrieves a list of all users on the platform
+
 ![admin_list_all_users.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/sequence_diagrams/admin/admin_list_all_users.png)
 
-### admin_list_deals
+### Admin List Deals
+
+Admin views a list of all deals on the platform
+
 ![admin_list_deals.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/sequence_diagrams/admin/admin_list_deals.png)
 
-### admin_list_investments
+### Admin List Investments
+
+Admin retrieves a list of all investments
+
 ![admin_list_investments.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/sequence_diagrams/admin/admin_list_investments.png)
 
-### admin_update_deal
+### Admin Update Deal
+
+Admin modifies details of an existing deal
+
 ![admin_update_deal.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/sequence_diagrams/admin/admin_update_deal.png)
 
 ## Authentication
 
-### authenticate_user
+### Authenticate User
+
+User logs in using Google SSO
+
 ![authenticate_user.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/sequence_diagrams/auth/authenticate_user.png)
 
-### create_or_update_user
+### Create Or Update User
+
+New user is created or existing user profile is updated
+
 ![create_or_update_user.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/sequence_diagrams/auth/create_or_update_user.png)
 
-### update_user_role
+### Update User Role
+
+User's role is updated in the system
+
 ![update_user_role.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/sequence_diagrams/auth/update_user_role.png)
 
 ## Investor Operations
 
-### create_investor_investment
+### Create Investor Investment
+
+Investor makes a new investment in a startup
+
 ![create_investor_investment.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/sequence_diagrams/investor/create_investor_investment.png)
 
-### get_investor_profile
+### Get Investor Profile
+
+Investor views their profile information
+
 ![get_investor_profile.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/sequence_diagrams/investor/get_investor_profile.png)
 
-### investor_request_dataroom
+### Investor Request Dataroom
+
+Investor requests access to a startup's data room
+
 ![investor_request_dataroom.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/sequence_diagrams/investor/investor_request_dataroom.png)
 
-### list_investor_investments
+### List Investor Investments
+
+Investor views a list of their investments
+
 ![list_investor_investments.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/sequence_diagrams/investor/list_investor_investments.png)
 
 ## Startup Operations
 
-### create_startup_deal
+### Create Startup Deal
+
+Startup creates a new investment deal
+
 ![create_startup_deal.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/sequence_diagrams/startup/create_startup_deal.png)
 
-### create_startup_investment
+### Create Startup Investment
+
+Startup records a new investment received
+
 ![create_startup_investment.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/sequence_diagrams/startup/create_startup_investment.png)
 
-### delete_startup_deal
+### Delete Startup Deal
+
+Startup removes an existing deal
+
 ![delete_startup_deal.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/sequence_diagrams/startup/delete_startup_deal.png)
 
-### get_startup_profile
+### Get Startup Profile
+
+Startup views their profile information
+
 ![get_startup_profile.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/sequence_diagrams/startup/get_startup_profile.png)
 
-### list_startup_deal
+### List Startup Deal
+
+Startup views a list of their active deals
+
 ![list_startup_deal.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/sequence_diagrams/startup/list_startup_deal.png)
 
-### update_startup_deal
+### Update Startup Deal
+
+Startup modifies an existing deal
+
 ![update_startup_deal.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/sequence_diagrams/startup/update_startup_deal.png)
 
-### update_startup_profile
+### Update Startup Profile
+
+Startup updates their profile information
+
 ![update_startup_profile.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/sequence_diagrams/startup/update_startup_profile.png)
