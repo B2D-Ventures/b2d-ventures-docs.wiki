@@ -25,4 +25,4 @@ This Wiki is an archive of the B2D Ventures project documentation.
 - [Project Board](https://github.com/orgs/B2D-Ventures/projects/2)
 
 ### API Documentation
-- [B2D Ventures API Endpoints](https://documenter.getpostman.com/view/21095095/2sAXjJ7ZR2)]
+- [B2D Ventures API Endpoints](https://documenter.getpostman.com/view/21095095/2sAXjJ7ZR2)
