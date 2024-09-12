@@ -4,7 +4,6 @@
 ## Brief Use Case
 - **Manage Users**: Admin can view and delete user accounts.
 - **Manage Deals**: Admin can approve, reject, or remove deals from the platform.
-- **Manage Investments**: Admin can view and delete investments.
 - **Manage Meetings**: Admin can view and delete meetings.
 - **View Dashboard**: Admin can access an overview of platform activities and metrics.
 - **Browse Deals**: Investors can view and filter available startup deals.
