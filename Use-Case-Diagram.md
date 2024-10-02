@@ -3,7 +3,7 @@
 
 ## Brief Use Case
 - **Manage Users**: Admin can view and delete user accounts.
-- **Manage Deals**: Admin can approve, reject, or remove deals; Startups can view, update, or delete their deals. Startups can view, update, or delete their deals.
+- **Manage Deals (Admin and Startup)**: Admin can approve, reject, or remove deals; Startups can view, update, or delete their own deals.
 - **Manage Meetings**: Admin can view and delete meetings; Investors and Startups can view scheduled meetings.
 - **View Meetings**: Investors and Startups can view details of their scheduled meetings.
 - **View Dashboard**: All users can access a role-specific dashboard with relevant metrics.
