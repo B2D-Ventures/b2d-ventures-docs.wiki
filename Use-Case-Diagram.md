@@ -3,8 +3,7 @@
 
 ## Brief Use Case
 - **Manage Deals (Admin and Startup)**: Admin can approve, reject, or remove deals; Startups can view, update, or delete their own deals.
-- **Manage Meetings**: Admin can view and delete meetings; Investors and Startups can view scheduled meetings.
-- **View Meetings**: Investors and Startups can view details of their scheduled meetings.
+- **View Meetings**: Admins, Investors, and Startups can view details of their scheduled meetings.
 - **View Dashboard**: All users can access a role-specific dashboard with relevant metrics.
 - **Browse Deals**: Investors can view and filter available startup deals.
 - **Make Investment**: Investors can process investments in selected startups.
@@ -37,10 +36,10 @@
 | Alternative scenarios | - No investments: System encourages browsing deals or setting up a profile<br>- Data discrepancy: The system provides an option to report issues to support                                                                                                                                                                                                                                                                                                           |
 | Flowchart             | ![both_view_investments.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/flowcharts/both_view_investments.png)                                                                                                                                                                                                                                                                                                                                 |
 
-### View Meetings (Investor and Startup)
+### View Meetings (Admins, Investor, and Startup)
 | Aspect                | Description                                                                                                                                                                                                                   |
 |-----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Main success scenario | 1. User (Startup or Investor) logs into their account.<br>2. User navigates to the "View Meetings" section.<br>3. System displays a list of all scheduled meetings for the user.<br>4. User selects a meeting to view details.<br>5. System shows comprehensive information about the meeting. |
+| Main success scenario | 1. User (Admin, Startup, and Investor) logs into their account.<br>2. User navigates to the "View Meetings" section.<br>3. System displays a list of all scheduled meetings for the user.<br>4. User selects a meeting to view details.<br>5. System shows comprehensive information about the meeting. |
 | Alternative scenarios | - No meetings scheduled: System suggests scheduling a new meeting.<br>- Meeting details not available: System provides an option to contact support.                                                                                                                |
 | Flowchart             | ![view_meetings.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/flowcharts/view_meetings.png)                                                                                                                                                 |
 
@@ -51,14 +50,6 @@
 | Main success scenario | 1. User logs into their account.<br>2. System displays the main dashboard based on the user's role.<br>&nbsp;&nbsp;- Investor: Dashboard shows investment performance, returns, and active deals.<br>&nbsp;&nbsp;- Startup: Dashboard shows fundraising progress, investor interest, and active deals.<br>&nbsp;&nbsp;- Admin: Dashboard shows platform activities, user metrics, and deal statuses.<br>3. User scrolls through different sections of the dashboard.<br>4. User clicks on a specific metric for more detailed information. |
 | Alternative scenarios | - Data loading error: System displays cached data with update time.<br>- Unusual activity detected: System alerts user of suspicious patterns.                                                                                                                                                                                                                  |
 | Flowchart             | ![view_dashboard.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/flowcharts/view_dashboard.png)                                                                                                                                                                                                                                         |
-
-### Manage Meetings (Admin)
-| Aspect                | Description                                                                                                                                                                                                                                                                                                |
-|-----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Main success scenario | 1. Admin accesses the "Manage Meetings" section<br>2. The system displays a table view of all scheduled meetings<br>3. Admin can filter meetings by date, participants, or status<br>4. Admin can edit meeting details if necessary<br>5. The system sends notifications to participants about any changes |
-| Alternative scenarios | - Double booking: System alerts admin of scheduling conflict<br>- Cancellation request: Admin processes request and notifies participants via email                                                                                                                                                        |
-| Flowchart             | ![admin_manage_meeting.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/flowcharts/admin_manage_meeting.png)                                                                                                                                                                        |
-
 
 ## Fully Dressed Use Case
 
