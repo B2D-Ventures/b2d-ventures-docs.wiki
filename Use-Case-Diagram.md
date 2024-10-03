@@ -2,7 +2,6 @@
 
 
 ## Brief Use Case
-- **Manage Users**: Admin can view and delete user accounts.
 - **Manage Deals (Admin and Startup)**: Admin can approve or reject deals; Startups can view, update, or delete their own deals.
 - **Manage Meetings**: Admin can view and delete meetings; Investors and Startups can view scheduled meetings.
 - **View Meetings**: Investors and Startups can view details of their scheduled meetings.
@@ -62,19 +61,6 @@
 
 
 ## Fully Dressed Use Case
-
-### Manage Users (Admin)
-| Aspect                  | Description                                                                                                                                                                                                                                                                                                                                                                           |
-|-------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Primary Actor           | Admin                                                                                                                                                                                                                                                                                                                                                                                 |
-| Stakeholders            | - Admin (managing users)<br>- Users (being managed)<br>- Platform (maintaining user integrity)                                                                                                                                                                                                                                                                                        |
-| Preconditions           | - Admin is logged in and authenticated<br>- Admin has the necessary permissions to manage users                                                                                                                                                                                                                                                                                       |
-| Success Guarantee       | - User accounts are successfully viewed, edited, or deleted as required                                                                                                                                                                                                                                                                                                               |
-| Main Success Scenario   | 1. Admin accesses the user management section of the administrative dashboard<br>2. System displays a list of all user accounts<br>3. Admin selects a user account to manage<br>5. Admin chooses to delete the user account<br>7. The admin confirms the deletion<br>8. System applies the changes and updates the user database<br>9. System confirms successful action to the admin |
-| Extensions              | - **4a. User account not found**:<br>  1. System notifies admin via email that the account doesn't exist<br>  2. Admin returns to the user list<br>- **5a. Admin lacks permission for the chosen action**:<br>  1. System notifies admin via email of insufficient permissions<br>  2. Admin is returned to the user details view                                                     |
-| Special Requirements    | - Security: All user data must be encrypted in transit and at rest<br>- Performance: User management actions should be completed within 5 seconds<br>- Usability: The interface should provide clear confirmation for irreversible actions like deletion<br>- Reliability: Changes must be logged for audit purposes                                                                  |
-| Frequency of Occurrence | Multiple times daily                                                                                                                                                                                                                                                                                                                                                                  |
-| Flowchart               | ![admin_manage_user.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/flowcharts/admin_manage_user.png)                                                                                                                                                                                                                                                         |
 
 ### Manage Deals (Admin and Startup)
 
