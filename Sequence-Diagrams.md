@@ -1,4 +1,3 @@
-# Sequence Diagrams
 A total of 21 Sequence Diagrams are included, each detailing a specific interaction or process within the platform. Below is a list of all Sequence Diagrams with brief descriptions:
 
 ## Admin Operations
