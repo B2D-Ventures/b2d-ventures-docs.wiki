@@ -1,5 +1,7 @@
 # Frontend Architecture Model
 
+![Frontend Architecture Model](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/images/frontend_structure.png)
+
 This frontend architecture outlines the structure of a Next.js application, highlighting the key pages, components, and APIs that form the core of the system.
 
 ## Key Pages and Their Roles
