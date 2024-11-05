@@ -1,4 +1,3 @@
-# UML Class Diagram
 ![uml_diagram.png](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/images/uml_diagram.png)
 
 The UML class diagram illustrates an API-oriented architecture comprising four primary components: Models, Viewsets, Serializers, and Services. Each component plays a crucial role in the system's functionality:
