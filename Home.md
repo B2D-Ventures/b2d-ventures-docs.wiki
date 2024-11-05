@@ -18,7 +18,7 @@ This Wiki is an archive of the B2D Ventures project documentation.
 - [[Use Case Diagram]]
 - [[UML Class Diagram]]
 - [[ER Diagram]]
-- [[Sequence Diagram]]
+- [[Sequence Diagrams]]
 
 
 ### Progression Documents
