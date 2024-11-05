@@ -1,13 +1,5 @@
 # Welcome to the B2D Ventures Wiki!
 
-<div align="center">
-    <img src="https://raw.githubusercontent.com/B2D-Ventures/b2d-ventures-docs/main/assets/images/logo.png" alt="Logo" width="80" height="80">
-    <h3>B2D Ventures Documentation</h3>
-    <p>
-        B2D Ventures is a web-based platform that connects investors with startup opportunities, facilitating secure investments and communication while ensuring regulatory compliance.
-    </p>
-</div>
-
 ## Documentation
 
 ### Project Overview
