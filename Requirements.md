@@ -1,5 +1,3 @@
-# Requirements
-
 ## Requirement Gathering
 - The platform should be a web-based application.
 - Investors should be able to browse all available startup deals.
