@@ -31,3 +31,70 @@ We'll have a daily meeting at 09:00 PM on Discord and the Sprint Retrospective w
 | PostgreSQL | Database management |
 | Git/GitHub | Version control and collaboration |
 | Vercel | Deployment |
+
+## Retrospectives
+
+This section captures team members' reflections on their achievements, areas for improvement, and suggestions for enhancing collaboration and productivity throughout each iteration.
+
+### Iteration 1 (Aug 12 - Aug 25)
+**Team Focus**: Thorough requirements analysis to clarify project goals while maintaining fast progress. Improve API knowledge and documentation.
+
+| Member | Proud of | Improvements | Suggestions |
+|--------|----------|--------------|-------------|
+| Krittin | Fast progress, few bugs, happy teammates | Focus more on requirements analysis for clarity | Increase team communication |
+| Yanatchara | Progress faster than expected | Improve API knowledge | Work faster |
+| Tantikon | Good work despite unfamiliarity with Next.js | Need more inspiration and better work tracking | Take a slower approach |
+
+### Iteration 2 (Aug 26 - Sep 08)
+**Team Focus**: Maintain efficient progress while improving API knowledge. Introduce regular team discussions for inspiration and enhance work tracking.
+
+| Member | Proud of | Improvements | Suggestions |
+|--------|----------|--------------|-------------|
+| Krittin | Good time management, lower stress | Refine high-level diagrams for easier coding | Work slower but more efficiently |
+| Yanatchara | Work completed as planned | Address overlooked build processes | Recode tasks and check the task board frequently |
+| Tantikon | Productive, tasks done on time | Some components did not meet expectations | Explore components from other resources |
+
+### Iteration 3 (Sep 09 - Sep 22)
+**Team Focus**: Enhance documentation clarity and increase code review frequency.
+
+| Member | Proud of | Improvements | Suggestions |
+|--------|----------|--------------|-------------|
+| Krittin | Effective collaboration and support | Need clearer documentation for new features | Schedule more team check-ins |
+| Yanatchara | Achieved all sprint goals | More frequent code reviews | Use pair programming for complex tasks |
+| Tantikon | Improved understanding of Next.js | Better time estimation for tasks | Create a shared resource library |
+
+### Iteration 4 (Sep 23 - Oct 06)
+**Team Focus**: Prioritize testing and streamline the development process.
+
+| Member | Proud of | Improvements | Suggestions |
+|--------|----------|--------------|-------------|
+| Krittin | Successfully integrated new features | More testing needed before deployment | Implement a testing checklist |
+| Yanatchara | Improved API response times | Addressed some technical debt | Regularly update the task board |
+| Tantikon | Contributed to team knowledge sharing | Need to streamline the development process | Allocate time for refactoring |
+
+### Iteration 5 (Oct 07 - Oct 20)
+**Team Focus**: Improve feedback mechanisms and communication on task status.
+
+| Member | Proud of | Improvements | Suggestions |
+|--------|----------|--------------|-------------|
+| Krittin | Strong team dynamics and support | Need to address feedback more promptly | Set up a feedback loop for ongoing tasks |
+| Yanatchara | Completed all planned features | Improve communication on task status | Use status updates in Discord |
+| Tantikon | Enhanced skills in component design | Some features took longer than expected | Break down larger tasks into smaller ones |
+
+### Iteration 6 (Oct 21 - Nov 03)
+**Team Focus**: Enhance user testing and refine the deployment process.
+
+| Member | Proud of | Improvements | Suggestions |
+|--------|----------|--------------|-------------|
+| Krittin | Successfully launched a new feature | More focus on user testing | Schedule user testing sessions |
+| Yanatchara | Positive feedback from users | Need to refine the deployment process | Document the deployment process |
+| Tantikon | Increased efficiency in coding | Some components still need optimization | Review component performance regularly |
+
+### Iteration 7 (Nov 04 - Nov 17)
+**Team Focus**: Address remaining bugs and set long-term objectives for the team.
+
+| Member | Proud of | Improvements | Suggestions |
+|--------|----------|--------------|-------------|
+| Krittin | Overall project progress and team morale | Need to address remaining bugs | Prioritize bug fixes in the next iteration |
+| Yanatchara | Achieved high-quality code standards | More focus on long-term goals | Set long-term objectives for the team |
+| Tantikon | Contributed to team learning sessions | Some tasks still lack clarity | Create clearer task descriptions |
