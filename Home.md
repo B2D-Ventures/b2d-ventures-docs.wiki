@@ -19,7 +19,7 @@
 - [[Frontend Architecture Model|Frontend Architecture Model]]
 
 ### Development Resources
-- [API Documentation](https://documenter.getpostman.com/view/21095095/2sAXjJ7ZR2)
+- [[API Documentation|API Documentation]]
 - [User Acceptance Testing](https://docs.google.com/document/d/12jsE6mOaThmWVJmP8j05VZ3C5uzXyUwipuSFVipiLrA/edit)
 - [Project Management Board](https://github.com/orgs/B2D-Ventures/projects/2)
 
