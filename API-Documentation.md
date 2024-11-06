@@ -1,7 +1,7 @@
 # API Endpoints
 [Full Version](https://documenter.getpostman.com/view/21095095/2sAXjJ7ZR2)
 
-Here is the list of the API endpoints that describe the various functionalities available in the system. These endpoints are categorized based on user roles, including authentication, admin operations, startup management, and investor interactions.
+Here is the list of 31 API endpoints that describe the various functionalities available in the system. These endpoints are categorized into 4 main sections: Authentication (4 endpoints), Admin operations (12 endpoints), Startup management (7 endpoints), and Investor interactions (8 endpoints). Each endpoint is designed to handle specific tasks within the platform.
 
 ## Authentication
 - **Create One User** - POST: `/api/v1/auth/register`: Register a new user in the system.
