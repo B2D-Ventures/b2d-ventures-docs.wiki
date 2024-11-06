@@ -41,7 +41,37 @@ The investment landscape for startups can be complex and challenging to navigate
   - Legal Team
 
 ## Development Plan
-Our Development Plan, Process, Components, and Tools are stored in [[Development Plan Wiki Page|Development Plan]]
+
+The development plan outlines the key phases and tasks required to build the B2D Ventures investment platform over a four-month timeline. Each month focuses on specific features and infrastructure to ensure a structured and efficient development process.
+
+### Timeline (4 Months)
+
+- **Month 1: Common Features and Infrastructure**
+  - Analyze requirements and design the system.
+  - Design the database schema and user interface mockups.
+  - Develop user registration and authentication.
+  - Implement the meeting scheduler and basic profile management.
+  - Start infrastructure setup and hosting configuration.
+
+- **Month 2: Admin Features**
+  - Develop the administrative dashboard.
+  - Implement the change approval system.
+  - Set up legal agreement system management.
+  - Continue infrastructure setup and security measures.
+
+- **Month 3: Investor Features**
+  - Develop startup deal browsing and filtering.
+  - Create simplified startup profile viewing.
+  - Implement access to private data rooms.
+  - Develop simulated investment processing and investor portfolio tracking.
+  - Begin integration testing.
+
+- **Month 4: Startup Features and Finalization**
+  - Develop and manage simplified startup profiles.
+  - Implement management of private data rooms.
+  - Set up functionality for receiving simulated investments.
+  - Conduct comprehensive testing and bug fixes.
+  - Finalize integrations and prepare documentation.
 
 ## Tech Stack
 
@@ -62,6 +92,8 @@ Our tech stack is carefully selected to ensure a robust, scalable, and user-frie
   - **Vercel**: The application is deployed using Vercel, optimized for frontend frameworks and static sites, with seamless integration with Next.js.
 
 ## Cost Estimation
+
+This section provides a breakdown of the estimated costs associated with developing the platform, including base features and optional extras.
 
 ### Base Features
 - Design and UX: ฿150,000
