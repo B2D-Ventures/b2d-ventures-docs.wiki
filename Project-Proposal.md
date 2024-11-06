@@ -40,19 +40,26 @@ The investment landscape for startups can be complex and challenging to navigate
   - Platform Administrators
   - Legal Team
 
-
 ## Development Plan
 Our Development Plan, Process, Components, and Tools are stored in [[Development Plan Wiki Page|Development Plan]]
 
-
 ## Tech Stack
 
-- UI Design: Figma
-- Frontend: React.js, Next.js, Tailwind CSS, HTML
-- Backend: Django (REST API architecture)
-- Database: PostgreSQL
-- Deployment: Vercel
+Our tech stack is carefully selected to ensure a robust, scalable, and user-friendly investment platform. We utilize modern frameworks and tools that enhance development efficiency and provide a seamless user experience.
 
+- **UI Design**: Figma is used for designing the mockup UI, offering a collaborative environment for creating and refining the user interface.
+- **Frontend**: 
+  - **React.js**: Serves as the primary framework for building the user interface, providing a component-based architecture for reusability and maintainability.
+  - **Next.js**: Handles routing and server-side rendering, enhancing performance and SEO capabilities.
+  - **Tailwind CSS**: A utility-first CSS framework for rapid and consistent design implementation.
+  - **HTML**: The foundational markup language for structuring web pages.
+- **Backend**: 
+  - **Django**: A high-level Python web framework used to build the backend, promoting rapid development and clean design.
+  - **REST API**: Implements a RESTful API architecture for scalable and flexible communication between frontend and backend.
+- **Database**: 
+  - **PostgreSQL**: An open-source relational database system for storing and managing application data, ensuring data integrity and reliability.
+- **Deployment**: 
+  - **Vercel**: The application is deployed using Vercel, optimized for frontend frameworks and static sites, with seamless integration with Next.js.
 
 ## Cost Estimation
 
@@ -70,4 +77,3 @@ Our Development Plan, Process, Components, and Tools are stored in [[Development
 - Messaging System: ฿80,000
 - Advanced Search and Filtering: ฿70,000
 - Automated Due Diligence Reports: ฿150,000
-
