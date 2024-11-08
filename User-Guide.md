@@ -1,4 +1,8 @@
 # B2D Ventures Platform User Guide
+## For Administrators
+
+### Deal Management
+1. Access "Admin Dashboard"
 2. Review pending deals under "Deal Approval"
 3. For each deal:
    - Verify information
@@ -63,4 +67,4 @@
 - Log out after each session
 - Report suspicious activities
 
-For technical support, contact: support@b2dventures.com
+For technical support, contact: jwizzed@outlook.com
