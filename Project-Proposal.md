@@ -1,6 +1,6 @@
 # B2D Ventures: Investment Platform for Startups
 
-B2D Ventures is a web-based platform that connects investors with startup opportunities, facilitating secure investments and communication while ensuring regulatory compliance.
+B2D Ventures is a project aimed at developing a web-based investment platform that connects investors with promising startup opportunities. The platform facilitates secure investments and seamless communication between investors and startups while ensuring compliance with relevant regulatory standards. By providing features such as deal browsing, private data rooms, and investment tracking, B2D Ventures seeks to create a user-friendly environment that empowers both investors and startups to engage effectively and make informed financial decisions.
 
 ## Background
 
