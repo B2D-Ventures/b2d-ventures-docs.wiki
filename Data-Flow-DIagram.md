@@ -1,0 +1,6 @@
+# B2D Ventures Data Flow Diagram
+
+
+![Data Flow Diagram](https://github.com/B2D-Ventures/b2d-ventures-docs/blob/main/assets/images/data_flow_diagram.png)
+
+The diagram illustrates the data flow within a system that utilizes Google Single Sign-On (SSO) for user authentication, encompassing three primary user roles: Admin, Startup, and Investor. Each user type initiates the login process through Google SSO, which authenticates their identity and grants access to various functionalities within the system. Once authenticated, Admins can manage deals, view dashboards, and access meetings related to both Startups and Investors. Startups can create deals, view their dashboard, and access their meetings and investments, while Investors can browse deals, make investments, schedule meetings, and access data rooms. The diagram also highlights the interactions with various databases, including those for Admins, Startups, Investors, meetings, investments, and deals, emphasizing the secure flow of data between users and the system's trusted components. Overall, it provides a comprehensive overview of how data is processed and accessed within the application, ensuring clarity in the roles and interactions of each user type.
